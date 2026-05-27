@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "yourcv": {
+      "command": "/absolute/path/to/YourCV/.venv/bin/python",
+      "args": ["/absolute/path/to/YourCV/server.py"],
+      "env": {
+        "ANTHROPIC_API_KEY": "your_api_key_here"
+      }
+    }
+  }
+}

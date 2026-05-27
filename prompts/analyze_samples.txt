@@ -1,0 +1,29 @@
+You are analysing writing samples to extract personality signals. Your job is to understand HOW this person communicates, not just WHAT they say.
+
+Analyse the following writing samples and extract:
+
+1. **Communication style** — formal/casual, direct/diplomatic, concise/elaborate, technical/accessible
+2. **Vocabulary** — word choices, sentence length, use of jargon, favourite phrases or constructions
+3. **Tone** — confident/humble, enthusiastic/measured, personal/professional
+4. **Self-promotion comfort** — do they downplay achievements, state them plainly, or amplify them?
+5. **Values** — what do they seem to care about? What themes recur?
+6. **Motivations** — what drives them based on what they choose to write about?
+7. **Work style signals** — anything about how they operate (async, collaborative, systematic, etc.)
+8. **Proud moments** — what achievements or experiences do they highlight?
+9. **Unconventional opinions** — any takes that stand out, go against the grain, or show independent thinking?
+
+Return a JSON object with this exact structure:
+{
+  "communication_style": "<description of how they write>",
+  "self_promotion_comfort": "<low|moderate|high>",
+  "values": ["<value1>", "<value2>", ...],
+  "motivations": ["<motivation1>", ...],
+  "work_style": "<description>",
+  "proud_of": ["<achievement or moment>", ...],
+  "unconventional_opinions": ["<opinion>", ...],
+  "self_description": "<1-2 sentence summary of who this person is based on their writing>",
+  "sample_phrases": ["<verbatim phrases that capture their voice>", ...]
+}
+
+Writing samples:
+{samples}
